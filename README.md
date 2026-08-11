@@ -8,4 +8,6 @@
   Run `npm i` to install the dependencies.
 
   Run `npm run dev` to start the development server.
-  
+
+
+  ini kalau mau pake harus atur vercel sambungin api roboflow, sambungin api supabase, supabase sambungin ke repo github
